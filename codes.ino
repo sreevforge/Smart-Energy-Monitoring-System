@@ -6,7 +6,7 @@
 // ----------- BLYNK -----------------
 #define BLYNK_TEMPLATE_ID "TMPL3RQJCsOwF"
 #define BLYNK_TEMPLATE_NAME "IoT BASED SMART ENERGY MONITORING STSTEM"
-#define BLYNK_AUTH_TOKEN "DJoR9SQ7UxaEsIrwS711QU3FPQMvCWSP"
+#define BLYNK_AUTH_TOKEN "Token from app"
 #define BLYNK_PRINT Serial
 
 // ----------- LIBRARIES -------------
@@ -18,8 +18,8 @@
 #include <Preferences.h>
 
 // ----------- WIFI ------------------
-char ssid[] = "Sreevisakh's S23+";
-char pass[] = "sreesree8075";
+char ssid[] = "device";
+char pass[] = "password";
 
 // ----------- PINS ------------------
 #define VOLTAGE_PIN 35
